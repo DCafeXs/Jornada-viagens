@@ -49,14 +49,14 @@ body {
 }
 .section-title hr {
   width: 180px;
-  height: 4px;
+  height: 5px;
   background-color: var(--secundary-color);
   border: none;
   border-radius: 5px;
   margin: 16px auto 32px;
 }
-@media screen and (min-width:768px) {
+@media screen and (min-width: 768px) {
   .section-title h2 {
-  font-size: 32px;
+    font-size: 32px;
   }
 }
